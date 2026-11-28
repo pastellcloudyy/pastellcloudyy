@@ -36,11 +36,12 @@
 </summary>
 <img src="https://file.garden/aFcXo5382hs7xX6v/0/bullcaca4.png" width="50" /> $${\color{#ffffff} 🖤\ thank\ you\ for\ nominations\ 🖤}$$ <img src="https://file.garden/aFcXo5382hs7xX6v/0/bullcaca3.png" width="50" />
 
-<a href="https://github.com/title-town">@title-town
-<a href="https://github.com/pt-fashion">@pt-fashion
-<a href="https://github.com/pt-friendships">@pt-friendships
-<a href="https://github.com/pt-ship-nominations">@pt-ship-nomination
-<a href="https://github.com/appreciation-pt">@appreciation-pt
-<a href="https://github.com/THE-TEMPIST">@THE-TEMPIST
+<a href="https://github.com/title-town">@ title-town
+<a href="https://github.com/pt-fashion">@ pt-fashion
+<a href="https://github.com/pt-friendships">@ pt-friendships
+<a href="https://github.com/pt-ship-nominations">@ pt-ship-nomination
+<a href="https://github.com/appreciation-pt">@ appreciation-pt
+<a href="https://github.com/THE-TEMPIST">@ THE-TEMPIST
+<a href="https://github.com/Bunny-town">@ Bunny-town
 </details>
 </div>
