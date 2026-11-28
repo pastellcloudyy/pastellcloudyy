@@ -17,7 +17,7 @@
         <p align='center'> $${\color{#FFFFFF}pastel/cloudy}$$ $${\color{#AD9EA8}or}$$ $${\color{#FFFFFF}time/bomb}$$ </p>
         <p align='center'> $${\color{#FFFFFF}he/they/it\ +\ any\ neopronouns}$$ </p>
         <p align='center'> $${\color{#AD9EA8}---------------}$$ </p>
-        <p align='center'> $${\color{#ffffff}do\ not\ interact\ unless\ I\ do}$$ </p>
+        <p align='center'> $${\color{#ffffff}do\ not\ interact\ unless\ I\ do\ or\ ata}$$ </p>
         <p align='center'> $${\color{#ffffff}don't\ c+h\ without\ permission}$$ </p>
         <p align='center'> $${\color{#6C5584}fandoms\ +\ people\ I\ know\ excluded}$$ </p>
         <p align='center'> <img src="https://file.garden/aFcXo5382hs7xX6v/0/bullcaca2.png" width="80" /> </p>
