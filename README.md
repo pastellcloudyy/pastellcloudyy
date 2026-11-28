@@ -1,6 +1,12 @@
 <div align="center">
 
-<a href="https://no-mercy-the-gameshow.fandom.com/wiki/Shadow"><img src="https://file.garden/aFcXo5382hs7xX6v/pony-town-uhg-dance-sit-ponyplush-4x.gif" width="100"> 
+<a href="https://no-mercy-the-gameshow.fandom.com/wiki/Shadow"><img src="https://file.garden/aFcXo5382hs7xX6v/pony-town-uhg-dance-sit-ponyplush-4x.gif" width="100">  <p align="center"> <p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31esz6byxxz2pbw6bdyvjca7umgy&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=6c5584&bar_color_cover=false">
+  </a>
+</p>
+  </a>
+</p>
 
 <p align='center'> $${\color{#AD9EA8}only\ online\ on\ weekends\ due\ to\ school\ unless\ sick\ or\ on\ break}$$ </p>
 
