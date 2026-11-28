@@ -1,14 +1,14 @@
 <div align="center">
 
 <a href="https://no-mercy-the-gameshow.fandom.com/wiki/Shadow"><img src="https://file.garden/aFcXo5382hs7xX6v/pony-town-uhg-dance-sit-ponyplush-4x.gif" width="100"> 
-   
-<p align='center'> <img src="https://file.garden/aFcXo5382hs7xX6v/0/bullcaca4.png" width="50" /> $${\color{#AD9EA8}only\ online\ on\ weekends\ due\ to\ school\ unless\ sick\ or\ on\ break}$$ <img src="https://file.garden/aFcXo5382hs7xX6v/0/bullcaca3.png" width="50" /> </p>
+
+<img src="https://file.garden/aFcXo5382hs7xX6v/0/bullcaca4.png" width="50" /> <p align='center'> $${\color{#AD9EA8}only\ online\ on\ weekends\ due\ to\ school\ unless\ sick\ or\ on\ break}$$ </p> <img src="https://file.garden/aFcXo5382hs7xX6v/0/bullcaca3.png" width="50" />
 
 </div>
 
 <p align='center'> <img src="https://file.garden/aFcXo5382hs7xX6v/0/bullshit1.png" width="1000" /> </p>
 
-<img align="right" img src="https://file.garden/aFcXo5382hs7xX6v/0/bullshiticon.png" width=400>
+<img align="right" img src="https://file.garden/aFcXo5382hs7xX6v/0/bullshiticon.png" width=500>
 <div align="center">
   <table>
     <tr>
