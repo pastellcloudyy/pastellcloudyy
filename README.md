@@ -41,5 +41,6 @@
 <a href="https://github.com/appreciation-pt">@ appreciation-pt
 <a href="https://github.com/THE-TEMPIST">@ THE-TEMPIST
 <a href="https://github.com/Bunny-town">@ Bunny-town
+<a href="https://github.com/pt-fandom">@ pt-fandom
 </details>
 </div>
