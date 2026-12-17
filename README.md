@@ -18,7 +18,7 @@
         <p align='center'> $${\color{#FFFFFF}he/they/it\ +\ any\ neopronouns}$$ </p>
         <p align='center'> $${\color{#AD9EA8}---------------}$$ </p>
         <p align='center'> $${\color{#ffffff}always\ interact\ with\ caution}$$ </p>
-        <p align='center'> $${\color{#ffffff}c+h\ is\ fine\ unless\ I'm\ with\ friends}$$ </p>
+        <p align='center'> $${\color{#ffffff}c+h\ only\ with\ permission\}$$ </p>
         <p align='center'> $${\color{#6C5584}fandoms\ +\ people\ I\ know\ excluded}$$ </p>
         <p align='center'> <img src="https://file.garden/aFcXo5382hs7xX6v/0/bullcaca2.png" width="80" /> </p>
       </td>
