@@ -3,6 +3,7 @@
 </div>
 <br>
 <p align='center'> $${\color{#AD9EA8}🌨\ ❄️\ winter\ break\ ---\ online\ when\ possible\ ❄️🌨}$$ </p>
+<p align='center'> $${\color{#6C5584}if\ I'm\ sitting\ on\ or\ behind\ someone\ they're\ probably\ blocked}$$ </p>
 
 <p align='center'> <img src="https://file.garden/aFcXo5382hs7xX6v/0/bullshit1.png" width="1000" /> </p>
 
