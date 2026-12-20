@@ -12,7 +12,7 @@
   <table>
     <tr>
       <td>
-         <p align='center'> <img align="center" src=https://komarev.com/ghpvc/?username=pastellcloudyy&color=000000&style=plastic&label=visitors+⟡> </p>
+      <p align='center'> <img align="center" src=https://komarev.com/ghpvc/?username=pastellcloudyy&color=000000&style=plastic&label=visitors+⟡> <a href="https://www.imood.com/imood"><img src="https://moods.imood.com/internet/current.gif"  alt="The current mood of the Internet at www.imood.com" border="0"></a> </p>
         <p align='center'> <img src="https://file.garden/aFcXo5382hs7xX6v/0/bullcaca1.png" width="50" /> </p>
         <p align='center'> $${\color{#6C5584}'\ '\ shadow\ isn't\ their\ real\ name\ '\ '}$$ </p>
         <p align='center'> $${\color{#FFFFFF}pastel/cloudy}$$ $${\color{#AD9EA8}or}$$ $${\color{#FFFFFF}time/bomb}$$ </p>
